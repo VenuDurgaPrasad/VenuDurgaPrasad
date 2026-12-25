@@ -12,4 +12,4 @@ Continuously learning, building, and improving.
 
 👨‍💻 Developer 🎓 MCA Graduate 🐍 Python 🌐 Web Development 🗄️ Database / SQL ⚙️ Software Development 🚀 Growth
 
-chusuko neeku oka detailed information istunnanu daani batti yela create chestey oka professional look vastundo ivu
+
