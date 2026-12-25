@@ -9,3 +9,12 @@ Technical Skills: Python | SQL | Flask | HTML | CSS | JavaScript | Git & GitHub
 Interested in developing practical applications, solving problems, and building efficient software solutions.
 
 Continuously learning, building, and improving.
+
+
+👨‍💻	Developer
+🎓	MCA Graduate
+🐍	Python
+🌐	Web Development
+🗄️	Database / SQL
+⚙️	Software Development
+🚀	Growth
