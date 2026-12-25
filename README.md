@@ -1,4 +1,5 @@
 
+
 <!-- Gradient Neon Header Banner -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,50:4facfe,100:f093fb&height=180&section=header&text=Hi%20there,%20I'm%20Venu%20Durga%20Prasad!&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=MCA%20Graduate%20%7C%20Aspiring%20Software%20Developer&descAlignY=60&descSize=18" width="100%" alt="Header Banner" />
@@ -59,11 +60,18 @@
 
 <br/>
 
-<!-- GitHub Stats & Languages -->
+<!-- GitHub Stats & Languages (Fixed) -->
 <h3>📊 GitHub Stats & Activity</h3>
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=VenuDurgaPrasad&show_icons=true&theme=tokyonight&border_color=f093fb&border_radius=10&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VenuDurgaPrasad&layout=compact&theme=tokyonight&border_color=4facfe&border_radius=10" alt="Top Languages" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=VenuDurgaPrasad&show_icons=true&theme=tokyonight&border_color=f093fb&border_radius=10" alt="GitHub Stats" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VenuDurgaPrasad&layout=compact&theme=tokyonight&border_color=4facfe&border_radius=10" alt="Top Languages" />
+</div>
+
+<br/>
+
+<!-- GitHub Streak Stats -->
+<div align="center">
+  <img height="155" src="https://streak-stats.demolab.com?user=VenuDurgaPrasad&theme=tokyonight&border=f093fb&border_radius=10" alt="GitHub Streak" />
 </div>
 
 <br/>
