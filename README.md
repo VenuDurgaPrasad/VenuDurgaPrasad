@@ -1,1 +1,11 @@
-# HI-there
+# HI-there 👍
+
+MCA Graduate | Aspiring Software Developer
+
+Focused on Python Development, Web Technologies, and Database Management.
+
+Technical Skills: Python | SQL | Flask | HTML | CSS | JavaScript | Git & GitHub
+
+Interested in developing practical applications, solving problems, and building efficient software solutions.
+
+Continuously learning, building, and improving.
